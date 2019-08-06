@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f4cd0784_5ea59925",
+        "filename": "INFO.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 5246
+      },
+      "writtenOn": "2019-08-06T04:58:53Z",
+      "side": 1,
+      "message": "Should be \"China Mobile\"",
+      "range": {
+        "startLine": 88,
+        "startChar": 16,
+        "endLine": 88,
+        "endChar": 21
+      },
+      "revId": "094134aabc9c3f2be8f787b7b6e5602c30cec807",
+      "serverId": "14b4e41f-c4e3-4fb9-9955-6a9b5656895a",
+      "unresolved": true
+    }
+  ]
+}
